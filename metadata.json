@@ -1,0 +1,6 @@
+{
+  "name": "THE DAILY",
+  "description": "Independent daily journalism covering global affairs, business, science, and culture in a refined digital broadsheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
